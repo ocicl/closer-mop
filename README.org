@@ -4,9 +4,9 @@ Closer to MOP is a compatibility layer that rectifies many of the
 absent or incorrect CLOS MOP features across a broad range of Common
 Lisp implementations.
 
-|---------+-------------------------------------------------|
-| source  | git:https://github.com/pcostanza/closer-mop.git |
-| commit  | 04db182                                         |
-| systems | closer-mop                                      |
-|---------+-------------------------------------------------|
+|---------+---------------------------------------------------|
+| source  | git:https://codeberg.org/pcostanza/closer-mop.git |
+| commit  | 497c94b                                           |
+| systems | closer-mop                                        |
+|---------+---------------------------------------------------|
  
