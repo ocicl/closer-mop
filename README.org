@@ -6,7 +6,7 @@ Lisp implementations.
 
 |---------+---------------------------------------------------|
 | source  | git:https://codeberg.org/pcostanza/closer-mop.git |
-| commit  | 497c94b                                           |
+| commit  | 04f89c1                                           |
 | systems | closer-mop                                        |
 |---------+---------------------------------------------------|
  
